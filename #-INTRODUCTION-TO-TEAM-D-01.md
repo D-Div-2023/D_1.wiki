@@ -1,5 +1,5 @@
 # MENTOR
-PRO.NIRANJAN .L. PATTAR
+PROF.NIRANJAN .L. PATTAR
 |SI.NO|Name|SRN|Mobile.No|Photo|
 |-----|----|---|---------|-----|
 |1.| ABHIJEET RACHAGOUDAR|02FE22BCS003|9663315374|![abhi](https://github.com/D-Div-2023/D_1/assets/131358447/43f756eb-b4d3-4838-9532-7553821f63ce)
